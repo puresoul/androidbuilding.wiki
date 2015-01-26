@@ -2,6 +2,7 @@
 
 
 `curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > /usr/local/bin/repo`
+
 `chmod 777 /usr/local/bin/repo`
 
 
