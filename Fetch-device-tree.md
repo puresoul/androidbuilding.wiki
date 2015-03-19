@@ -10,7 +10,7 @@ BR=/opt/android/$ROM
 
 `mv android_device_lge_d605 $BR/device/lge/d605`
 
-**Get kernel source and install it
+**Get kernel source and install it**
 
 `git clone https://github.com/puresoul/android_kernel_lge_d605.git`
 
